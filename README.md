@@ -15,7 +15,7 @@ Blood is a systems programming language by [Anomaly](https://anoma.ly) that comp
 > [!WARNING]
 > Blood is pre-alpha and changes without backward compatibility. Its own cryptography and TLS are unaudited. Community projects here are independent of Anomaly; check each one before you depend on it.
 
-Every entry links to a public source. Projects in the list contain Blood code, checked by looking for `.blood` files in the repository. 430 projects and resources so far, plus videos.
+Every entry links to a public source. Projects in the list contain Blood code, checked by looking for `.blood` files in the repository. 431 projects and resources so far, plus videos.
 
 ## Featured
 
@@ -174,6 +174,7 @@ _Everyday CLI tools written in Blood._
 - [bh](https://github.com/maria-rcks/bh) - Read-only subset of the GitHub CLI covering the reads that coding agents make most, using gh's own login.
 - [bit](https://github.com/maria-rcks/bit) - Early reimplementation of everyday git commands for Linux that hands everything else to the installed git.
 - [bkit](https://github.com/maria-rcks/bkit) - Shared base for Blood command-line tools that hands calls it does not cover to the system's own tool.
+- [Bleed-Git](https://github.com/duketopceo/bleed-git) - Git-compatible version control engine written in pure Blood with zero C or FFI.
 - [bleet](https://github.com/maria-rcks/bleet) - Runs jobs on whichever of your machines has room and shows them all on one page; early work.
 - [bliggity](https://github.com/Den1zzDev/bliggity) - Unofficial rewrite of ziggity with subprocess-free Git reads.
 - [Blood Anything](https://github.com/nazeeh111/blood-anything) - CLI for deciding which parts of a program to port to Blood: profiles a workload, checks the port against the original and measures it through the caller.
